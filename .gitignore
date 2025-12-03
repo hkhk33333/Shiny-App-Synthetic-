@@ -1,0 +1,13 @@
+.Rhistory
+.RData
+.Rproj.user/
+.Rproj
+.DS_Store
+rsconnect/
+*.Rproj
+*.Rhistory
+.quarto/
+.Renviron
+.env
+node_modules/
+
